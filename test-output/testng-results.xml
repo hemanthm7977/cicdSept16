@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-15T18:27:56 IST" name="Default suite" finished-at="2025-09-15T18:28:38 IST" duration-ms="42137">
+    <groups>
+      <group name="PurchaseOrder">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" name="submitOrder" class="hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest"/>
+      </group> <!-- PurchaseOrder -->
+    </groups>
+    <test started-at="2025-09-15T18:27:56 IST" name="Default test" finished-at="2025-09-15T18:28:38 IST" duration-ms="42137">
+      <class name="hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:27:56 IST" name="launchApplication" finished-at="2025-09-15T18:28:00 IST" duration-ms="3957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:00 IST" name="submitOrder" data-provider="getData" finished-at="2025-09-15T18:28:15 IST" duration-ms="14558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Hemanth12*, emailID=hemanthrahul@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:15 IST" name="tearDown" finished-at="2025-09-15T18:28:15 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:15 IST" name="launchApplication" finished-at="2025-09-15T18:28:19 IST" duration-ms="3780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:19 IST" name="submitOrder" data-provider="getData" finished-at="2025-09-15T18:28:34 IST" duration-ms="14885" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Hemanth12*, emailID=hemanthm797@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:34 IST" name="tearDown" finished-at="2025-09-15T18:28:34 IST" duration-ms="374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:34 IST" name="launchApplication" finished-at="2025-09-15T18:28:37 IST" duration-ms="2890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:37 IST" name="OrderHistoryTest" finished-at="2025-09-15T18:28:38 IST" depends-on-methods="hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest.submitOrder" duration-ms="932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest@7dc3712]" started-at="2025-09-15T18:28:38 IST" name="tearDown" finished-at="2025-09-15T18:28:38 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- hemanth.Selenium.FrameworkDesign.Tests.SubmitOrderTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
